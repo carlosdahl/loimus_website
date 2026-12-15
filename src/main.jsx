@@ -5,7 +5,7 @@ import "./styles.css";
 const activities = [
   {
     id: "bastu",
-    title: "Uppleva en varm stund i vår bastu.",
+    title: "Uppleva en varm stund i vår bastu",
     image: "/images/sauna-detail.png",
     imageAlt: "En träbastu och bastutillbehör",
     copy: "Du kan komma med ditt gäng och ha privat bastu eller droppa in och dela bastun med möjliga nya kamrater.",
@@ -19,7 +19,7 @@ const activities = [
     title: "Friluft camping",
     image: "/images/camping.png",
     imageAlt: "Tält på en campingplats i skogen",
-    copy: "Bo hos oss på ett sätt som passar just dig. Välj ett av våra campingområden. Oavsett om du vill ha naturkänsla eller lite mer komfort får du ett smidigt och familjevänligt boende med tillgång till restauranger och massor av aktiviteter direkt på området.",
+    copy: "Bo hos oss på ett sätt som passar just dig. Välj ett av våra campingområden. Oavsett om du vill ha naturkänsla eller lite mer komfort får du ett smidigt och familjevänligt boende med tillgång till restauranger och massor av aktiviteter direkt på området. Här bor du inte bara; du har upplevelser runt varje hörn.",
     action: "Skicka intresseanmälan",
     href: "/camping",
     actionHref: "/intresseanmalan?service=Camping",
@@ -30,7 +30,7 @@ const activities = [
     title: "Upplev sällskap med dina kära runt en mysig brasa",
     image: "/images/campfire.png",
     imageAlt: "En sprakande brasa vid tält och campingstolar",
-    copy: "Njut av bål och möjlighet att grilla i ett av våra campingområden. Efter en bra äventyrsdag kan du slå dig ner framför elden och koppla av.",
+    copy: "Njuta av bål och möjlighet att grilla i ett av våra camping området. Efter en bra äventyr dag sätta dig framför bål i en av våras utomhus vedeld. Du kan vara själv eller ha sällskap av dina släckningar och kära.",
     action: "Skicka intresseanmälan",
     href: "/upplevelser",
     actionHref: "/intresseanmalan?service=Upplevelser",
@@ -41,10 +41,10 @@ const activities = [
     title: "Vandring",
     image: "/images/hiking.png",
     imageAlt: "Vandrare på en skogsstig",
-    copy: "Ta dig till skogen och vandra i Holmön i Umeå. Upplevelseplatsen Kvarnfallet ligger i ett område med spännande Tivedsnatur och har en rik kulturhistoria. Det är en mysig och uppskattad picknickplats och en utgångspunkt för vandringsleder i olika längd och svårigheter.",
+    copy: "Ta dig till skogen och vandra i Holmön i Luleå. Upplevelseplatsen Kvarnfallet ligger i ett område med spännande Tivedsnatur och har en rik kulturhistoria. Det är en mysig och uppskattad picknickplats och en utgångspunkt för vandringsleder i olika längd och svårigheter.",
     action: "Boka vandring",
-    href: "/upplevelser",
-    actionHref: "/intresseanmalan?service=Vandring",
+    href: "/upplevelser#vandring",
+    actionHref: "/boka?service=Vandring",
     side: "left",
   },
   {
@@ -52,10 +52,10 @@ const activities = [
     title: "Grillplats",
     image: "/images/grill.png",
     imageAlt: "Grillplats med eld och ved",
-    copy: "För en trevlig fika- eller grillstund, ta gärna med en matkorg. Här finns flera sitt- och bänkplatser, tre iordningsställda grillplatser och vindskydd. Platsen är tillgänglighetsanpassad med gångvägar till dammen, grillplatserna och kolmileplatsen. Här finns även en torrdass.",
+    copy: "För en trevlig fika- eller grillstund Ta gärna med en matkorg, här finns flera sitt- och bänkplatser, tre iordningsställda grillplatser och vindskydd. Platsen är tillgänglighetsanpassad med gångvägar till både dammen, grillplatser och kolmileplatsen. Här finns även en torrdass.",
     action: "Boka grillplats",
-    href: "/upplevelser",
-    actionHref: "/intresseanmalan?service=Grillplats",
+    href: "/upplevelser#grill",
+    actionHref: "/boka?service=Grillplats",
     side: "right",
   },
   {
@@ -63,21 +63,21 @@ const activities = [
     title: "Lär dig att göra din egen pizza",
     image: "/images/pizza.png",
     imageAlt: "Pizza som gräddas i en vedeldad ugn",
-    copy: "Lär dig göra din egen vedugnsbakade pizza. Du får guidning i hur du får till den bästa värmen, bästa degen och godaste pizzan.",
-    action: "Boka baka pizza",
-    href: "/upplevelser",
-    actionHref: "/intresseanmalan?service=Pizza",
+    copy: "Lär dig göra din egen vedugnsbakad pizza, du får guidning i hur du får till den bästa värmen, bästa degen och godaste pizzan av Zanichellis pizza.",
+    action: "Boka pizza",
+    href: "/upplevelser#pizza",
+    actionHref: "/boka?service=Pizza",
     side: "left",
   },
   {
     id: "yoga",
-    title: "Avslappna och träna yoga hos oss",
+    title: "Avslappna och träna Yoga hos oss",
     image: "/images/yoga.png",
     imageAlt: "En grupp som tränar yoga utomhus i solnedgången",
-    copy: "Slappna av i kroppen och håll dig i mjuka rörelser med vår yogagrupp. Koppla av från stressig vardag och glöm telefonen med 40–60 minuter av yogaövning. Kom med dina kompisar och träffa nya.",
+    copy: "Slappna av kroppen och hålla dig y mjuka rörelse med vår yoga träningsgrupp. Koppla av från stressig vardag och glöm telefonen med 40-60 minuter av yoga övning. Kom med dina kompisar och nya kompisar. Längd: 45 min | 60 min. Pris: 4900 kr | 5900 kr exkl moms. Över 20 pers 5900 kr | 6900 kr exkl moms.",
     action: "Boka yogapass",
-    href: "/upplevelser",
-    actionHref: "/intresseanmalan?service=Yoga",
+    href: "/upplevelser#yoga",
+    actionHref: "/boka?service=Yoga",
     side: "right",
   },
   {
@@ -96,7 +96,7 @@ const activities = [
     title: "Bröllop",
     image: "/images/wedding.png",
     imageAlt: "Brudpar på en lantlig gård",
-    copy: "Skapa ett unikt minne för en speciell dag. Du har möjlighet att hyra hela lokalen och fira bröllopsdagen i en mysig miljö med natur och frihetskänsla.",
+    copy: "Ska en unik minne till en special dag. Du har möjlighet att hyra hela lokalen och fira din längtade bröllopsdagen. Upplev en minne för alltid i en mysigt stället med natur och frihet känsla. På ön ni kan bli av kopplad från resten av varden och leva deras egna moment. Om väder tillåten no kan säga: “JA” med en strålande solnedgången med deras favorit musiksom backgrund.",
     action: "Skicka intresseanmälan",
     href: "/boka-hela-loimus",
     actionHref: "/intresseanmalan?service=Brollop",
@@ -174,56 +174,65 @@ function PublicHeader({ hero = false }) {
 function PublicFooter() {
   return (
     <footer className="site-footer">
-      <div>
-        <h2>Om oss</h2>
-        <a href="/om-oss">Kontakt uppgifter</a>
-      </div>
-      <div>
-        <h2>Hjälp</h2>
-        <a href="/om-oss#faq">FAQ – Vanliga frågor</a>
-        <a href="/om-oss#villkor">Avbokningsvillkor</a>
-        <a href="/om-oss#nyhetsbrev">Nyhetsbrev</a>
-      </div>
-      <div>
-        <h2>Hitta hit</h2>
-        <a href="/om-oss#hitta-hit">Hur kommer man hit?</a>
-        <a href="/utforska-garden">Utforska gården</a>
-      </div>
-      <div>
-        <h2>Följ Loimus</h2>
-        <a href="/om-oss#recensioner">Kundrecensioner</a>
-        <a href="/om-oss#sociala-medier">Sociala medier</a>
-      </div>
-      <a className="admin-entry" href="/admin">
-        Admin
-      </a>
+      <div><a href="/om-oss">Om oss</a><a href="/om-oss">Kontakt uppgifter</a></div>
+      <div><a href="/om-oss">FAQ- Vanliga frågor</a><span>Avbokning villkor</span><span>Nyhestbrev</span></div>
+      <div><a href="/om-oss">Hur kommer man hit?</a><a href="/utforska-garden">Utforska gården</a></div>
+      <div><a href="/om-oss">Kunden resention</a></div>
+      <div><span>Sociala medier</span></div>
     </footer>
   );
 }
 
-function PublicLayout({ children }) {
+function PublicLayout({ children, showFooter = true }) {
   return (
     <main className="public-site">
       <PublicHeader />
+      <PageArrows />
       {children}
-      <PublicFooter />
+      {showFooter && <PublicFooter />}
     </main>
+  );
+}
+
+function PageArrows() {
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  const arrows = {
+    "/boka-bastu": ["/", "/camping"],
+    "/bastu": ["/", "/camping"],
+    "/camping": ["/boka-bastu", "/upplevelser"],
+    "/upplevelser": ["/camping", "/boka-hela-loimus"],
+    "/upplevelse-paket": ["/camping", "/boka-hela-loimus"],
+    "/boka-hela-loimus": ["/upplevelser", "/eventkalender"],
+    "/eventkalender": ["/boka-hela-loimus", "/om-oss"],
+    "/om-oss": ["/eventkalender", "/utforska-garden"],
+    "/utforska-garden": ["/om-oss", "/"],
+  };
+  const destinations = arrows[path];
+  if (!destinations) return null;
+
+  return (
+    <nav className="page-arrows" aria-label="Sidnavigering">
+      <a href={destinations[0]} aria-label="Föregående sida">←</a>
+      <a href={destinations[1]} aria-label="Nästa sida">→</a>
+    </nav>
   );
 }
 
 function ActivitySection({ activity }) {
   return (
     <section
-      className={`activity-row activity-row--${activity.side}`}
+      className={`activity-row activity-row--${activity.side}${activity.tone ? ` activity-row--${activity.tone}` : ""}${activity.showMore === false ? " activity-row--no-more" : ""}`}
       id={activity.id}
       aria-labelledby={`${activity.id}-title`}
     >
       <div className="activity-copy">
         <h2 id={`${activity.id}-title`}>{activity.title}</h2>
         <p>{activity.copy}</p>
-        <a className="button button--outline" href={activity.href}>
-          Visa mer <span aria-hidden="true">›</span>
-        </a>
+        {activity.showMore !== false && (
+          <a className="button button--outline" href={activity.href}>
+            Visa mer <span aria-hidden="true">↗</span>
+          </a>
+        )}
         <a className="button button--orange" href={activity.actionHref}>
           {activity.action}
         </a>
@@ -241,7 +250,7 @@ function HomePage() {
         <PublicHeader hero />
         <div className="hero__content">
           <h1 id="hero-title">Vedeldad bastu vid havet</h1>
-          <p>Avsläpp dig från kyl väder och njuta av bastu ensam eller i gemensam sällskap.</p>
+          <p>Avslappna dig från kyl väder och njuta av bastu ensam eller i gemensam sällskap.</p>
           <a className="button button--orange" href="/boka-bastu">
             Boka Bastu
           </a>
@@ -281,68 +290,86 @@ function FeatureRows({ items }) {
 }
 
 function CampingPage() {
-  const campingActivities = activities.filter((activity) => activity.id === "camping" || activity.id === "upplevelser");
+  const campingActivities = [
+    { ...activities.find((activity) => activity.id === "camping"), image: "/images/figma/camping-tents.png", side: "left", tone: "clay", showMore: false },
+    { ...activities.find((activity) => activity.id === "upplevelser"), image: "/images/figma/camping-fire.png", side: "right", tone: "sand", title: "Upplev sällskap med dina kära runt en mysig bålen", showMore: false },
+  ];
   return (
     <PublicLayout>
-      <PageHero
-        title="Camping"
-        copy="Bo nära naturen och upplev Loimus från tältplatsen."
-        image="/images/camping.png"
-        imageAlt="Tält på en campingplats i skogen"
-      />
-      <section className="page-intro">
-        <h2>Välj din plats</h2>
-        <p>Friluftscamping med skog, eld och nära till aktiviteter på gården.</p>
-      </section>
-      <FeatureRows items={campingActivities} />
+      <div className="page-title"><h1>Camping</h1></div>
+      <div className="camping-page">
+        <FeatureRows items={campingActivities} />
+      </div>
     </PublicLayout>
   );
 }
 
 function ExperiencesPage() {
-  const experienceActivities = activities.filter((activity) =>
-    ["vandring", "grill", "pizza", "yoga"].includes(activity.id),
-  );
+  const experienceActivities = [
+    { ...activities.find((activity) => activity.id === "vandring"), image: "/images/figma/experience-walking.png", side: "right", tone: "green", showMore: false },
+    { ...activities.find((activity) => activity.id === "grill"), image: "/images/figma/experience-grill.png", side: "left", tone: "green", showMore: false },
+    { ...activities.find((activity) => activity.id === "pizza"), image: "/images/figma/experience-pizza.png", side: "right", tone: "sand", showMore: false },
+    { ...activities.find((activity) => activity.id === "yoga"), image: "/images/figma/experience-yoga.png", side: "left", tone: "pink", showMore: false },
+  ];
   return (
     <PublicLayout>
-      <PageHero
-        title="Upplevelser"
-        copy="Hitta en aktivitet att göra tillsammans – ute i naturen eller runt bordet."
-        image="/images/hiking.png"
-        imageAlt="Vandrare på en skogsstig"
-      />
-      <FeatureRows items={experienceActivities} />
+      <div className="experience-page">
+        <img className="experience-decoration experience-decoration--guideline" src="/images/figma/experience-guideline.png" alt="" />
+        <img className="experience-decoration experience-decoration--steps" src="/images/figma/experience-steps.svg" alt="" />
+        <img className="experience-decoration experience-decoration--walk" src="/images/figma/experience-walk.svg" alt="" />
+        <img className="experience-decoration experience-decoration--pizza" src="/images/figma/experience-pizza-icons.svg" alt="" />
+        <div className="experience-yoga-mark" aria-hidden="true">
+          <img src="/images/figma/experience-yoga-head.svg" alt="" />
+          <img src="/images/figma/experience-yoga-arms.svg" alt="" />
+          <img src="/images/figma/experience-yoga-torso.svg" alt="" />
+          <img src="/images/figma/experience-yoga-legs.svg" alt="" />
+        </div>
+        <FeatureRows items={experienceActivities} />
+      </div>
     </PublicLayout>
   );
 }
 
 function VenuePage() {
-  const venueActivities = activities.filter((activity) => ["foretag", "brollop"].includes(activity.id));
+  const companyActivity = activities.find((activity) => activity.id === "foretag");
+  const weddingActivity = activities.find((activity) => activity.id === "brollop");
   return (
     <PublicLayout>
-      <PageHero
-        title="Boka hela Loimus"
-        copy="Samla kollegor, familj och vänner på en plats för en dag eller en hel helg."
-        image="/images/conference.png"
-        imageAlt="En grupp samlad till en presentation"
-      />
-      <FeatureRows items={venueActivities} />
+      <section className="venue-page">
+        <div className="venue-gallery" aria-label="Bilder från företagsevent">
+          <img src="/images/figma/venue-company-1.png" alt="Föreläsning för en grupp" />
+          <img src="/images/figma/venue-company-2.png" alt="Möte runt ett bord" />
+          <img src="/images/figma/venue-company-3.png" alt="Kollegor planerar tillsammans" />
+        </div>
+        <article className="venue-company">
+          <h1>För Företaget</h1>
+          <p>Ta med ditt arbetslag på en härlig dag ut till Holmön, kombinera arbete med återhämtning &amp; gruppstärkande roliga aktiviteter. Vi skräddarsyr dagen efter era behov och önskemål. Se dom olika aktiviteterna och markera det som ni önskar så styr vi upp dagen åt er.</p>
+          <div className="venue-details">
+            <ul>
+              <li>Dukning</li><li>Projektor och whiteboard</li><li>Stolar och bord</li><li>Högtalare, mikrofon</li>
+              <li>Öppen golvyta för rörelse</li><li>Plats ute i naturen med sittplatser</li><li>Mat</li><li>Öppen bar</li>
+              <li>Middag två eller tre rätters</li><li>Lunch buffe</li><li>Fika, frukt och snax</li><li>Nått från grillen</li><li>Mat över öppen eld</li>
+            </ul>
+            <div>
+              <p>Färdigt Lyxpaketet för företaget: "Så Mycket Bättre"</p>
+              <p>Starta dagen &amp; den tidiga morgonen med smörgås &amp; kaffe, landa, följt av möte kring långbordet i vår loge. Sedan blir gruppen guidad på en enkel naturvandring ut till havet där vilda kocken möter upp och ger en introduktion till hur vi bäst lagar våra lokala råvaror över öppen eld som vi sedan får smaka på och avnjuta till lunch. På vandringen tillbaka bjuds gruppen på en överraskning, en aktivitet som vi förberett. När ni kommer tillbaka är bastun varm och det finns möjlighet till kallbad, vila i hängmattan eller ta en kaffe i trädgården. Innan avresa så är det middag i logen med livemusik. Så mycket bättre kan det inte bli!</p>
+            </div>
+          </div>
+          <a className="button button--orange" href={companyActivity.actionHref}>{companyActivity.action}</a>
+        </article>
+        <FeatureRows items={[{ ...weddingActivity, image: "/images/figma/venue-wedding.png", side: "left", tone: "plain", showMore: false }]} />
+      </section>
     </PublicLayout>
   );
 }
 
 function EventsPage() {
-  const events = ["Musik på stranden", "Bastu & bål", "Skördefestival café"];
+  const events = ["Musik på sanden", "Pizza & bärs", "Skotervåffel café"];
   return (
     <PublicLayout>
-      <section className="simple-page">
-        <h1>Eventkalender</h1>
+      <section className="events-page" aria-label="Kommande event">
         <div className="event-list">
-          {events.map((event) => (
-            <a href={`/intresseanmalan?service=${encodeURIComponent(event)}`} key={event}>
-              {event}
-            </a>
-          ))}
+          {events.map((event) => <p key={event}>{event}</p>)}
         </div>
       </section>
     </PublicLayout>
@@ -352,25 +379,23 @@ function EventsPage() {
 function AboutPage() {
   return (
     <PublicLayout>
-      <section className="simple-page about-page">
+      <section className="about-page">
         <h1>Om oss</h1>
-        <p>Loimus samlar bastu, kaffe och upplevelser i en naturnära miljö.</p>
+        <p>Loimos Bastuträdgård ska bli en unik mötesplats där natur, mat, hälsa och gemenskap förenas i en genuin skärgårdsmiljö. Verksamheten erbjuder upplevelsebaserade paket för grupper med fokus på återhämtning, lokala smaker och naturupplevelser.</p>
         <h2 id="hitta-hit">Ta sig hit</h2>
-        <p>Planera ditt besök och hitta gården via färjan och vägarna längs vattnet.</p>
-        <a className="button button--orange" href="/utforska-garden">
-          Utforska gården
-        </a>
-        <h2 id="faq">Vanliga frågor</h2>
-        <p id="villkor">Kontakta oss om bokning, tillgänglighet eller avbokningsvillkor.</p>
-        <a href="mailto:hej@loimus.se">hej@loimus.se</a>
-        <h2 id="nyhetsbrev">Nyhetsbrev</h2>
-        <form className="inline-signup" onSubmit={(event) => event.preventDefault()}>
-          <label htmlFor="newsletter-email">E-post</label>
-          <input id="newsletter-email" type="email" required />
-          <button className="button button--orange" type="submit">Prenumerera</button>
-        </form>
-        <span id="recensioner" />
-        <span id="sociala-medier" />
+        <p>Du tar dig till Holmön från Umeå genom att först åka till färjeläget i Norrfjärden norr om Umeå och därifrån ta vägfärjan över Kvarken. Färjan på Holmöleden är avgiftsfri och överfarten tar cirka 45 minuter.</p>
+        <p><strong>Holmöbyaväg 25, Holmön 91803 Sverige</strong></p>
+        <div className="about-tabs">
+          <a href="#recensioner">Recensioner</a><a href="#faq">FAQ- Vanliga frågor</a><a href="#kontakt">Kontakt uppgifter</a>
+        </div>
+        <div className="about-details">
+          <div id="recensioner" className="reviews">
+            <span aria-label="5 av 5 stjärnor">★★★★★</span>
+            <button type="button">Betygsätt denna plats</button>
+          </div>
+          <section id="faq"><h2>FAQ- Vanliga frågor</h2><p>Har du frågor om bokning, tillgänglighet eller avbokningsvillkor? Kontakta oss så hjälper vi dig.</p></section>
+          <section id="kontakt"><h2>Kontakt uppgifter</h2><a href="mailto:hej@loimus.se">hej@loimus.se</a><a className="button button--sand" href="mailto:hej@loimus.se">Ställa en fråga</a></section>
+        </div>
       </section>
     </PublicLayout>
   );
@@ -418,7 +443,6 @@ function SaunaPage() {
   return (
     <PublicLayout>
       <section className="sauna-page">
-        <h1>Boka bastu</h1>
         <div className="sauna-options">
           {saunaOptions.map((option) => (
             <article className="sauna-option" key={option.id}>
@@ -441,15 +465,73 @@ function SaunaPage() {
   );
 }
 
+const calendarWeekdays = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
+const calendarMonths = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function DateTimeCalendar({ date, onDateChange, time, onTimeChange, idPrefix = "booking" }) {
+  const [month, setMonth] = useState(new Date(2027, 0, 1));
+  const firstDay = new Date(month.getFullYear(), month.getMonth(), 1).getDay();
+  const dayCount = new Date(month.getFullYear(), month.getMonth() + 1, 0).getDate();
+  const monthDate = (day) => `${month.getFullYear()}-${String(month.getMonth() + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+
+  function moveMonth(offset) {
+    setMonth((current) => new Date(current.getFullYear(), current.getMonth() + offset, 1));
+  }
+
+  return (
+    <div className="date-picker">
+      <div className="date-picker__header">
+        <button type="button" onClick={() => moveMonth(-1)} aria-label="Föregående månad">‹</button>
+        <strong>{calendarMonths[month.getMonth()]}, {month.getFullYear()}</strong>
+        <button type="button" onClick={() => moveMonth(1)} aria-label="Nästa månad">›</button>
+      </div>
+      <div className="date-picker__grid" role="group" aria-label="Välj datum">
+        {calendarWeekdays.map((day) => <span className="date-picker__weekday" key={day}>{day}</span>)}
+        {Array.from({ length: firstDay }, (_, index) => <span className="date-picker__empty" key={`empty-${index}`} />)}
+        {Array.from({ length: dayCount }, (_, index) => {
+          const day = index + 1;
+          const value = monthDate(day);
+          return (
+            <button
+              className={date === value ? "is-selected" : ""}
+              type="button"
+              key={value}
+              onClick={() => onDateChange(value)}
+              aria-pressed={date === value}
+            >
+              {day}
+            </button>
+          );
+        })}
+      </div>
+      <div className="date-picker__time">
+        <label htmlFor={`${idPrefix}-time`}>Time</label>
+        <select id={`${idPrefix}-time`} value={time} onChange={(event) => onTimeChange(event.target.value)}>
+          {["10:00", "12:00", "14:00", "14:30", "16:00", "18:00"].map((slot) => <option key={slot}>{slot}</option>)}
+        </select>
+        <span>30</span><span>00</span>
+      </div>
+      <div className="date-picker__actions">
+        <button type="button" onClick={() => onDateChange("")}>Clear</button>
+        <button type="button" onClick={() => onDateChange(new Date().toISOString().slice(0, 10))}>Today</button>
+        <span aria-hidden="true">OK</span>
+      </div>
+    </div>
+  );
+}
+
 function SaunaCalendarPanel({ option }) {
+  const [date, setDate] = useState("2027-01-17");
+  const [time, setTime] = useState("14:00");
+  const [guests, setGuests] = useState("2");
+
   function submitBooking(event) {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
     const booking = {
       service: option.title,
-      date: formData.get("date"),
-      time: formData.get("time"),
-      guests: formData.get("guests"),
+      date,
+      time,
+      guests,
       price: option.price,
     };
     sessionStorage.setItem("loimus-booking", JSON.stringify(booking));
@@ -466,25 +548,13 @@ function SaunaCalendarPanel({ option }) {
         <p className="sauna-observation">Ta med handduk och badkläder. Avbokning kan göras fram till 24 timmar före bokningen.</p>
       </div>
       <form className="sauna-calendar" onSubmit={submitBooking}>
-        <label>
-          Datum
-          <input name="date" type="date" required />
-        </label>
-        <label>
-          Tid
-          <select name="time" defaultValue="14:00">
-            <option>10:00</option>
-            <option>12:00</option>
-            <option>14:00</option>
-            <option>16:00</option>
-            <option>18:00</option>
+        <DateTimeCalendar date={date} onDateChange={setDate} time={time} onTimeChange={setTime} idPrefix={option.id} />
+        <label className="guest-count">Antal personer
+          <select value={guests} onChange={(event) => setGuests(event.target.value)}>
+            {Array.from({ length: 15 }, (_, index) => <option key={index + 1}>{index + 1}</option>)}
           </select>
         </label>
-        <label>
-          Antal personer
-          <input name="guests" type="number" min="1" max="15" defaultValue="2" required />
-        </label>
-        <button className="button button--orange" type="submit">Boka</button>
+        <button className="button button--orange" type="submit" disabled={!date}>Boka</button>
       </form>
     </section>
   );
@@ -512,8 +582,10 @@ function readBooking() {
 
 function BookingReviewPage() {
   const [booking] = useState(readBooking);
-  const [payment, setPayment] = useState("Swish");
+  const [payment, setPayment] = useState("Kort");
   const hasSelection = Boolean(booking.date);
+  const [startHour, startMinute] = String(booking.time).split(":").map(Number);
+  const endTime = `${String((startHour + 2) % 24).padStart(2, "0")}:${String(startMinute || 0).padStart(2, "0")}`;
 
   function submit(event) {
     event.preventDefault();
@@ -523,49 +595,100 @@ function BookingReviewPage() {
       name: formData.get("name"),
       email: formData.get("email"),
       phone: formData.get("phone"),
+      address: formData.get("address"),
     }));
     window.location.href = payment === "Swish" ? "/swish" : "/bokning-bekraftad";
   }
 
   return (
-    <PublicLayout>
+    <PublicLayout showFooter={false}>
       <section className="checkout-page">
         <div className="checkout-progress" aria-label="Bokningssteg">
-          <span className="is-current">1</span><i /><span>2</span><i /><span>3</span>
+          <span className="is-current">1</span><i /><span className="is-current">2</span><i /><span>3</span>
         </div>
-        <h1>Granska din bokning</h1>
-        {!hasSelection && <p className="checkout-notice">Välj datum och tid innan du fortsätter.</p>}
+        <h1>Gränsa din bokning</h1>
+        {!hasSelection && <p className="checkout-notice">Välj datum och tid innan du fortsätter. <a href="/boka-bastu">Tillbaka till datumval</a></p>}
         <form className="checkout-form" onSubmit={submit}>
-          <div className="checkout-summary">
-            <h2>Ditt val</h2>
-            <strong>{booking.service}</strong>
-            <span>{booking.date || "Datum inte valt"} · {booking.time}</span>
-            <span>{booking.guests} personer</span>
-            <strong>Att betala: {booking.price}</strong>
+          <div className="checkout-top">
+            <div className="checkout-summary">
+              <h2>Din val</h2>
+              <strong>{booking.service}</strong>
+              <span>Antal personer: {booking.guests}</span>
+              <span>Datumet: {booking.date || "Välj datum"}</span>
+              <span>Kl: {booking.time} - {endTime}</span>
+              <strong>Att betala: {booking.price}</strong>
+            </div>
+            <div className="checkout-customer">
+              <label>Full namn<input name="name" placeholder="Full namn" autoComplete="name" required /></label>
+              <label>e-mail<input name="email" type="email" placeholder="e-mail" autoComplete="email" required /></label>
+              <label>Mobil nummer<input name="phone" type="tel" placeholder="Mobil nummer" autoComplete="tel" required /></label>
+              <label>Adress<input name="address" placeholder="Adress" autoComplete="street-address" required /></label>
+              <button className="button button--plain" type="button" onClick={() => document.getElementById("payment")?.scrollIntoView({ behavior: "smooth" })}>
+                Bekräfta
+              </button>
+            </div>
           </div>
-          <div className="checkout-customer">
-            <h2>Dina uppgifter</h2>
-            <label>Namn<input name="name" autoComplete="name" required /></label>
-            <label>E-post<input name="email" type="email" autoComplete="email" required /></label>
-            <label>Telefon<input name="phone" type="tel" autoComplete="tel" required /></label>
-          </div>
-          <fieldset className="payment-methods">
-            <legend>Välj betalningsmetod</legend>
-            {["Swish", "Kort", "Gåvokort"].map((method) => (
-              <label key={method}>
-                <input
-                  type="radio"
-                  name="payment-method"
-                  value={method}
-                  checked={payment === method}
-                  onChange={() => setPayment(method)}
-                />
-                {method}
+          <section className="payment-section" id="payment">
+            <h2>Välj batalning metod</h2>
+            <fieldset className="payment-methods">
+              <legend className="visually-hidden">Välj betalningsmetod</legend>
+              <label className={payment === "Kort" ? "is-selected" : ""}>
+                <input type="radio" name="payment-method" value="Kort" checked={payment === "Kort"} onChange={() => setPayment("Kort")} />
+                Kort
               </label>
-            ))}
-          </fieldset>
-          <button className="button button--orange" type="submit" disabled={!hasSelection}>Betala</button>
-          <a className="checkout-back" href="/boka-bastu">Tillbaka</a>
+              <label className={payment === "Swish" ? "is-selected" : ""}>
+                <input type="radio" name="payment-method" value="Swish" checked={payment === "Swish"} onChange={() => setPayment("Swish")} />
+                <img className="swish-wordmark" src="/images/figma/swish-logo.png" alt="Swish" />
+              </label>
+            </fieldset>
+            {payment === "Kort" && (
+              <div className="card-details">
+                <label>Kort nummer<input inputMode="numeric" placeholder="1234  1234  1234  1234" required /></label>
+                <label>Giltighetstid<input placeholder="MM/YY" required /></label>
+                <label>Säkerhets kod<input inputMode="numeric" placeholder="CVC" required /></label>
+                <label className="card-details__name">Kort namnen<input placeholder="Förnamn" required /><input placeholder="Efternamn" required /></label>
+              </div>
+            )}
+          </section>
+          <button className="button button--orange checkout-pay" type="submit" disabled={!hasSelection}>Betala</button>
+        </form>
+      </section>
+    </PublicLayout>
+  );
+}
+
+function BookingSelectionPage() {
+  const service = new URLSearchParams(window.location.search).get("service") || "Upplevelse";
+  const [date, setDate] = useState("");
+  const [time, setTime] = useState("14:00");
+  const [guests, setGuests] = useState("2");
+
+  function submit(event) {
+    event.preventDefault();
+    if (!date) return;
+    sessionStorage.setItem("loimus-booking", JSON.stringify({
+      service,
+      date,
+      time,
+      guests,
+      price: "Pris enligt aktivitet",
+    }));
+    window.location.href = "/bekrafta-bokning";
+  }
+
+  return (
+    <PublicLayout showFooter={false}>
+      <section className="booking-selection">
+        <h1>{service}</h1>
+        <p>Välj datum, tid och antal personer för din bokning.</p>
+        <form className="booking-selection__form" onSubmit={submit}>
+          <DateTimeCalendar date={date} onDateChange={setDate} time={time} onTimeChange={setTime} />
+          <label>Antal personer
+            <select value={guests} onChange={(event) => setGuests(event.target.value)}>
+              {Array.from({ length: 20 }, (_, index) => <option key={index + 1}>{index + 1}</option>)}
+            </select>
+          </label>
+          <button className="button button--orange" type="submit" disabled={!date}>Fortsätt</button>
         </form>
       </section>
     </PublicLayout>
@@ -575,25 +698,34 @@ function BookingReviewPage() {
 function SwishPage() {
   return (
     <main className="swish-page">
-      <div className="swish-phone">
-        <p>Loimus</p>
-        <div className="swish-logo" aria-label="Swish">↻</div>
-        <h1>Betala med Swish</h1>
-        <p>Öppna Swish och godkänn betalningen för att slutföra din bokning.</p>
-        <a className="button button--orange" href="/bokning-bekraftad">Jag har betalat</a>
-        <a href="/bekrafta-bokning">Tillbaka</a>
-      </div>
+      <section className="swish-app" aria-label="Swish betalning">
+        <button className="swish-settings" type="button" aria-label="Inställningar">⚙</button>
+        <h1>Loimus</h1>
+        <img className="swish-app__logo" src="/images/figma/swish-app-logo.png" alt="" />
+        <a className="button swish-app__pay" href="/bokning-bekraftad">Swisha</a>
+        <div className="swish-app__quick-actions">
+          <div><span className="swish-quick-icon">▦</span><span>Visa QR</span></div>
+          <div><span className="swish-quick-icon">⌗</span><span>Skanna</span></div>
+        </div>
+        <nav className="swish-app__nav" aria-label="Swish navigation">
+          <span>⌂<small>Hem</small></span><span>▤<small>Förfråga</small></span><span>◷<small>Historik</small></span>
+        </nav>
+        <div className="swish-app__links">
+          <a href="/bekrafta-bokning">Tillbaka</a>
+          <a href="/">Avbry</a>
+        </div>
+      </section>
     </main>
   );
 }
 
 function BookingSuccessPage() {
   return (
-    <PublicLayout>
+    <PublicLayout showFooter={false}>
       <section className="success-page">
         <h1>Tack för din bokning</h1>
-        <p>Vi har skickat bokningsbekräftelse till din mejl.</p>
-        <a className="button button--orange" href="/">Tillbaka till hemsidan</a>
+        <p>Vi har skickat bokning bekräftelse till din mejl.</p>
+        <a className="success-home" href="/"><span aria-hidden="true">⌂</span> Till baka till home page</a>
       </section>
     </PublicLayout>
   );
@@ -609,27 +741,25 @@ function InterestPage() {
   }
 
   return (
-    <PublicLayout>
+    <PublicLayout showFooter={false}>
       <section className="interest-page">
         {submitted ? (
           <div className="interest-success">
-            <h1>Tack för din intresseanmälan!</h1>
+            <h1>Tack för din intresseanmälan</h1>
             <p>Vi återkommer till dig så snart vi kan.</p>
             <a className="button button--orange" href="/">Tillbaka till hemsidan</a>
           </div>
         ) : (
           <>
-            <h1>Intresseanmälan</h1>
-            <h2>Person uppgifter</h2>
+            <h1>Person uppgifter</h1>
             <form className="interest-form" onSubmit={submit}>
-              <label>Namn<input name="name" autoComplete="name" required /></label>
-              <label>E-post<input name="email" type="email" autoComplete="email" required /></label>
-              <label>Telefon<input name="phone" type="tel" autoComplete="tel" /></label>
-              <label>Aktivitet<input name="service" defaultValue={service} /></label>
-              <label>Meddelande<textarea name="message" rows="4" /></label>
+              <input type="hidden" name="service" value={service} />
+              <label>Full namn<input name="name" placeholder="Full namn" autoComplete="name" required /></label>
+              <label>e-mail<input name="email" type="email" placeholder="e-mail" autoComplete="email" required /></label>
+              <label>Mobil nummer<input name="phone" type="tel" placeholder="Mobil nummer" autoComplete="tel" required /></label>
+              <label>Adress<input name="address" placeholder="Adress" autoComplete="street-address" required /></label>
               <button className="button button--orange" type="submit">Skicka intresseanmälan</button>
             </form>
-            <p className="form-note">Demoläge – uppgifterna sparas eller skickas inte.</p>
           </>
         )}
       </section>
@@ -867,6 +997,7 @@ function App() {
   if (path === "/om-oss") return <AboutPage />;
   if (path === "/utforska-garden") return <FarmPage />;
   if (path === "/intresseanmalan") return <InterestPage />;
+  if (path === "/boka") return <BookingSelectionPage />;
   if (path === "/bekrafta-bokning") return <BookingReviewPage />;
   if (path === "/swish") return <SwishPage />;
   if (path === "/bokning-bekraftad") return <BookingSuccessPage />;
