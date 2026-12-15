@@ -107,6 +107,7 @@ a {
   justify-content: space-between;
   gap: 48px;
   padding: 14px 30px 18px;
+  color: #fff;
   background: var(--green);
 }
 
@@ -127,6 +128,512 @@ a {
 .site-nav a:hover,
 .site-nav a:focus-visible {
   opacity: 0.75;
+}
+
+.site-header--hero {
+  position: relative;
+  z-index: 1;
+}
+
+.public-page-hero {
+  display: grid;
+  min-height: 400px;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  color: #fff;
+  background: var(--green);
+}
+
+.public-page-hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 48px clamp(28px, 7vw, 100px);
+}
+
+.public-page-hero__copy .eyebrow {
+  color: #fff;
+}
+
+.public-page-hero__copy h1 {
+  margin: 0 0 14px;
+  font-size: clamp(42px, 5vw, 72px);
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.public-page-hero__copy > p:last-of-type {
+  max-width: 560px;
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.public-page-hero > img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+}
+
+.page-intro {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 58px 28px 20px;
+  text-align: center;
+}
+
+.page-intro h2 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.page-intro p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.simple-page {
+  width: min(100% - 48px, 900px);
+  min-height: 390px;
+  margin: 0 auto;
+  padding: 72px 0 84px;
+}
+
+.simple-page h1 {
+  margin: 0 0 24px;
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.simple-page h2 {
+  margin: 38px 0 10px;
+  font-size: 24px;
+}
+
+.simple-page p {
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.event-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid #dfe1e4;
+}
+
+.event-list a {
+  padding: 20px 10px;
+  border-bottom: 1px solid #dfe1e4;
+  text-decoration: none;
+}
+
+.event-list a:hover,
+.event-list a:focus-visible {
+  color: var(--green);
+}
+
+.inline-signup {
+  display: flex;
+  max-width: 640px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.inline-signup input {
+  min-width: 220px;
+  flex: 1;
+  border: 1px solid #c9cdd0;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.farm-map-page {
+  width: min(100% - 40px, 1240px);
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+.farm-map-page h1 {
+  margin: 0 0 24px;
+  font-size: clamp(30px, 4vw, 48px);
+}
+
+.farm-map-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sauna-page {
+  padding: 36px 0 0;
+}
+
+.sauna-page > h1 {
+  margin: 0 0 26px;
+  padding: 0 clamp(20px, 5vw, 72px);
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.sauna-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 0 clamp(20px, 5vw, 72px);
+  background: #0c2340;
+}
+
+.sauna-option {
+  overflow: hidden;
+  color: #fff;
+  background: #0c2340;
+}
+
+.sauna-option img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.sauna-option > div {
+  min-height: 150px;
+  padding: 18px 20px 20px;
+}
+
+.sauna-option h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.sauna-option p {
+  min-height: 36px;
+  margin: 0 0 14px;
+  color: #e6ebf0;
+  font-size: 14px;
+}
+
+.sauna-option .button,
+.sauna-booking-panel .button {
+  min-height: 34px;
+  padding: 6px 12px;
+}
+
+.sauna-booking-list {
+  padding: 2px 0 20px;
+}
+
+.sauna-booking-panel {
+  display: grid;
+  min-height: 370px;
+  grid-template-columns: 1.05fr 0.9fr 0.95fr;
+  align-items: stretch;
+  margin: 44px 0;
+  background: #0c2340;
+  color: #fff;
+  scroll-margin-top: 24px;
+}
+
+.sauna-booking-panel > img {
+  width: 100%;
+  height: 100%;
+  min-height: 370px;
+  object-fit: cover;
+}
+
+.sauna-booking-panel__details {
+  padding: 26px 22px;
+}
+
+.sauna-booking-panel__details h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+.sauna-booking-panel__details p {
+  margin: 0 0 12px;
+  line-height: 1.45;
+}
+
+.sauna-observation {
+  border: 1px solid rgb(255 255 255 / 55%);
+  padding: 10px;
+  font-size: 12px;
+}
+
+.sauna-calendar {
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  margin: 20px;
+  border-radius: 3px;
+  padding: 18px;
+  color: #141414;
+  background: #fff;
+}
+
+.sauna-calendar label,
+.checkout-customer label,
+.interest-form label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.sauna-calendar input,
+.sauna-calendar select,
+.checkout-customer input,
+.interest-form input,
+.interest-form textarea {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid #c9cdd0;
+  border-radius: 4px;
+  padding: 7px 9px;
+  color: #141414;
+  background: #fff;
+}
+
+.checkout-page {
+  width: min(100% - 40px, 850px);
+  margin: 0 auto;
+  padding: 34px 0 66px;
+}
+
+.checkout-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 28px;
+}
+
+.checkout-progress span {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #d7d7d7;
+  font-size: 12px;
+}
+
+.checkout-progress span.is-current {
+  background: var(--green);
+}
+
+.checkout-progress i {
+  width: min(20vw, 170px);
+  height: 1px;
+  background: #d7d7d7;
+}
+
+.checkout-page > h1 {
+  margin: 0 0 22px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.checkout-notice {
+  padding: 10px 14px;
+  color: #8a4c00;
+  background: #fff1d2;
+}
+
+.checkout-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.checkout-summary {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 20px;
+  color: #fff;
+  background: #0c2340;
+}
+
+.checkout-summary h2,
+.checkout-customer h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.checkout-summary span {
+  color: #e7ecf2;
+  font-size: 14px;
+}
+
+.checkout-customer {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.payment-methods {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  border: 0;
+  border-top: 1px solid #dedede;
+  padding: 16px 0;
+}
+
+.payment-methods legend {
+  padding: 12px 0;
+  font-weight: 700;
+}
+
+.payment-methods label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.checkout-form > .button {
+  justify-self: center;
+  grid-column: 1 / -1;
+}
+
+.checkout-form > .button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.checkout-back {
+  justify-self: center;
+  grid-column: 1 / -1;
+  color: var(--muted);
+}
+
+.swish-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background: #f3f5f8;
+}
+
+.swish-phone {
+  display: grid;
+  width: min(100%, 360px);
+  justify-items: center;
+  gap: 16px;
+  border-radius: 20px;
+  padding: 34px 26px;
+  background: #fff;
+  box-shadow: 0 8px 36px rgb(0 0 0 / 12%);
+  text-align: center;
+}
+
+.swish-phone > p:first-child {
+  margin: 0;
+  font-weight: 700;
+}
+
+.swish-phone h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.swish-phone > p:not(:first-child) {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.swish-logo {
+  display: grid;
+  width: 82px;
+  height: 82px;
+  place-items: center;
+  border: 7px solid #00a9e0;
+  border-right-color: #e51f6f;
+  border-bottom-color: #f4bd00;
+  border-radius: 50%;
+  color: #00a9e0;
+  font-size: 50px;
+  line-height: 1;
+}
+
+.swish-phone > a:last-child {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.success-page {
+  display: flex;
+  min-height: 450px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.success-page h1 {
+  margin: 0 0 14px;
+  font-size: 28px;
+}
+
+.success-page p {
+  margin: 0 0 22px;
+  font-weight: 600;
+}
+
+.interest-page {
+  width: min(100% - 40px, 520px);
+  min-height: 440px;
+  margin: 0 auto;
+  padding: 42px 0 54px;
+}
+
+.interest-page > h1 {
+  margin: 0 0 28px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.interest-page > h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.interest-form {
+  display: grid;
+  gap: 11px;
+}
+
+.interest-form input,
+.interest-form textarea {
+  border: 0;
+  border-radius: 12px;
+  background: #ededed;
+}
+
+.interest-form textarea {
+  resize: vertical;
+}
+
+.interest-form .button {
+  justify-self: start;
+  margin-top: 4px;
+}
+
+.interest-page .form-note {
+  margin-top: 12px;
+}
+
+.interest-success {
+  padding: 54px 0;
+  text-align: center;
 }
 
 .hero__content {
@@ -479,6 +986,14 @@ a {
   height: 16px;
 }
 
+.admin-route-control--previous img {
+  transform: rotate(180deg);
+}
+
+.admin-route-control--next img {
+  transform: none;
+}
+
 .admin-profile {
   display: flex;
   align-items: center;
@@ -743,6 +1258,11 @@ a {
     font-size: 28px;
   }
 
+  .public-page-hero__copy {
+    padding-right: 36px;
+    padding-left: 36px;
+  }
+
   .admin-sidebar {
     width: 200px;
     flex-basis: 200px;
@@ -786,6 +1306,25 @@ a {
     overflow-x: auto;
     padding: 4px 0;
     font-size: 14px;
+  }
+
+  .public-page-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .public-page-hero > img {
+    min-height: 250px;
+    max-height: 340px;
+    order: 0;
+  }
+
+  .public-page-hero__copy {
+    order: 1;
+    padding: 34px 24px;
+  }
+
+  .public-page-hero__copy h1 {
+    font-size: clamp(40px, 11vw, 58px);
   }
 
   .hero__content {
@@ -843,8 +1382,89 @@ a {
     padding: 30px 24px 70px;
   }
 
-  .booking-dialog {
-    padding: 30px 22px;
+  .simple-page {
+    width: calc(100% - 40px);
+    padding: 44px 0 56px;
+  }
+
+  .farm-map-page {
+    width: calc(100% - 24px);
+    padding: 34px 0 44px;
+  }
+
+  .sauna-page {
+    padding-top: 28px;
+  }
+
+  .sauna-options {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0 20px;
+  }
+
+  .sauna-option {
+    display: grid;
+    grid-template-columns: minmax(110px, 0.8fr) minmax(0, 1fr);
+  }
+
+  .sauna-option img {
+    height: 100%;
+    min-height: 180px;
+  }
+
+  .sauna-option > div {
+    min-height: 0;
+    padding: 16px;
+  }
+
+  .sauna-booking-panel {
+    grid-template-columns: 1fr;
+    margin: 30px 0;
+  }
+
+  .sauna-booking-panel > img {
+    height: min(70vw, 340px);
+    min-height: 0;
+  }
+
+  .sauna-booking-panel__details {
+    padding: 22px;
+  }
+
+  .sauna-calendar {
+    margin: 0 18px 20px;
+  }
+
+  .checkout-page {
+    width: calc(100% - 32px);
+    padding-top: 28px;
+  }
+
+  .checkout-form {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-form > .button,
+  .checkout-back,
+  .payment-methods {
+    grid-column: 1;
+  }
+
+  .interest-page {
+    width: calc(100% - 40px);
+  }
+
+  .inline-signup {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .inline-signup input {
+    width: 100%;
+  }
+
+  .admin-route-controls {
+    gap: 8px;
   }
 
   .admin-shell {
