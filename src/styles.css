@@ -791,7 +791,8 @@ a {
   font-weight: 600;
 }
 
-.site-footer a {
+.site-footer a,
+.site-footer span {
   display: block;
   width: fit-content;
   margin-top: 8px;
@@ -1571,5 +1572,1260 @@ a {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+.page-arrows {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  color: #141414;
+  background: #fff;
+}
+
+.page-arrows a {
+  min-width: 24px;
+  font-size: 24px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.page-title {
+  min-height: 80px;
+  padding: 31px 4.25% 12px;
+  background: #fff;
+}
+
+.page-title h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.68px;
+}
+
+.activity-row {
+  position: relative;
+  min-height: 500px;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 0;
+  scroll-margin-top: 20px;
+}
+
+.activity-copy {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 50px clamp(28px, 4.3vw, 64px);
+}
+
+.activity-copy h2 {
+  font-size: clamp(24px, 2.25vw, 34px);
+  letter-spacing: -0.45px;
+}
+
+.activity-copy p {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.activity-image {
+  height: 100%;
+  min-height: 500px;
+}
+
+.activity-row--clay .activity-copy {
+  color: #fff;
+  background: #984f42;
+}
+
+.activity-row--sand .activity-copy,
+.button--sand {
+  color: #fff;
+  background: #c58750;
+}
+
+.activity-row--green .activity-copy,
+.activity-row--green {
+  color: #fff;
+  background: #42987a;
+}
+
+.activity-row--pink .activity-copy {
+  color: #fff;
+  background: #cc6284;
+}
+
+.activity-row--plain .activity-copy {
+  color: #141414;
+  background: #fff;
+}
+
+.activity-row--clay .activity-copy .button--outline,
+.activity-row--sand .activity-copy .button--outline,
+.activity-row--green .activity-copy .button--outline,
+.activity-row--pink .activity-copy .button--outline {
+  color: #fff;
+  border-color: #fff;
+}
+
+.activity-row--no-more .activity-copy .button--orange {
+  margin-top: 20px;
+}
+
+.camping-page .activity-row {
+  min-height: 500px;
+}
+
+.camping-page .activity-row + .activity-row {
+  margin-top: 80px;
+}
+
+.camping-page .activity-row--left .activity-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.camping-page .activity-row--left .activity-image {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.camping-page .activity-row--right .activity-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.camping-page .activity-row--right .activity-image {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.experience-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #42987a;
+}
+
+.experience-page .feature-rows {
+  position: relative;
+  z-index: 1;
+}
+
+.experience-page .activity-row {
+  min-height: 620px;
+  background: transparent;
+}
+
+.experience-page .activity-row--green .activity-copy {
+  background: transparent;
+}
+
+.experience-page .activity-row--sand {
+  min-height: 507px;
+  background: #b08b6b;
+}
+
+.experience-page .activity-row--pink {
+  min-height: 594px;
+  background: #cc6284;
+}
+
+.experience-page .activity-image {
+  min-height: 0;
+  height: 100%;
+}
+
+.experience-decoration {
+  position: absolute;
+  z-index: 0;
+  max-width: none;
+  pointer-events: none;
+}
+
+.experience-decoration--guideline {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  object-fit: fill;
+}
+
+.experience-decoration--steps {
+  top: 2%;
+  right: 8%;
+  width: 90%;
+  height: 39%;
+  object-fit: fill;
+  opacity: 0.72;
+}
+
+.experience-decoration--walk {
+  top: 8%;
+  left: 0.8%;
+  width: 99%;
+  height: 44%;
+  object-fit: fill;
+  opacity: 0.72;
+}
+
+.experience-decoration--pizza {
+  top: 51%;
+  left: 1%;
+  width: 53%;
+  height: 14%;
+  object-fit: fill;
+  opacity: 0.55;
+}
+
+.experience-yoga-mark {
+  position: absolute;
+  z-index: 0;
+  top: 74%;
+  right: 14%;
+  width: 42%;
+  height: 18%;
+  pointer-events: none;
+}
+
+.experience-yoga-mark img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  opacity: 0.2;
+}
+
+.experience-yoga-mark img:nth-child(2) {
+  inset: 20% 0 auto;
+  height: 50%;
+}
+
+.experience-yoga-mark img:nth-child(3) {
+  inset: 50% 0 auto;
+  height: 25%;
+}
+
+.experience-yoga-mark img:nth-child(4) {
+  inset: auto 0 0;
+  height: 38%;
+}
+
+.venue-page {
+  padding: 0 16px 42px;
+}
+
+.venue-gallery {
+  display: grid;
+  height: 310px;
+  grid-template-columns: 1.1fr 0.98fr 1.1fr;
+  gap: 12px;
+  margin: 8px 0 20px;
+}
+
+.venue-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.venue-company {
+  padding: 0 4.2% 55px;
+}
+
+.venue-company h1 {
+  margin: 0 0 16px;
+  font-size: 34px;
+}
+
+.venue-company > p,
+.venue-details {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.venue-details {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.52fr) 1.48fr;
+  gap: 24px;
+  margin: 16px 0;
+}
+
+.venue-details ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.venue-details p {
+  margin: 0 0 8px;
+}
+
+.venue-page > .feature-rows .activity-row {
+  min-height: 455px;
+}
+
+.venue-page > .feature-rows .activity-row .activity-image {
+  min-height: 455px;
+}
+
+.events-page {
+  min-height: 630px;
+  padding: 145px max(calc((100vw - 1230px) / 2), 8vw) 80px;
+}
+
+.event-list {
+  display: grid;
+  width: fit-content;
+  gap: 25px;
+  border: 0;
+}
+
+.event-list p {
+  margin: 0;
+  border-bottom: 1px solid #141414;
+  padding: 0 8px 7px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.about-page {
+  min-height: 624px;
+  padding: 38px 5.55% 60px;
+}
+
+.about-page > h1,
+.about-page > h2 {
+  margin: 0 0 14px;
+  font-size: 34px;
+  letter-spacing: -0.68px;
+}
+
+.about-page > h2 {
+  margin-top: 48px;
+}
+
+.about-page > p {
+  margin: 0 0 6px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.about-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 28px;
+  border-bottom: 1px solid #777;
+  padding: 0 10px 8px;
+}
+
+.about-tabs a {
+  color: #141414;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  gap: 28px;
+  padding-top: 18px;
+}
+
+.about-details section {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.about-details h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.about-details p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.reviews {
+  display: grid;
+  justify-items: start;
+  gap: 9px;
+}
+
+.reviews span {
+  color: #ffc529;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+.reviews button {
+  border: 0;
+  border-radius: 4px;
+  padding: 5px 8px;
+  color: #fff;
+  background: #cc6284;
+  font-size: 11px;
+}
+
+.about-details .button--sand {
+  width: fit-content;
+  margin-top: 6px;
+  border-radius: 4px;
+  padding: 5px 8px;
+  text-decoration: none;
+}
+
+.interest-page {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 131px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 42px 24px 70px;
+}
+
+.interest-page > h1 {
+  margin-bottom: 38px;
+  font-size: 50px;
+  text-align: center;
+}
+
+.interest-form {
+  width: min(100%, 350px);
+  gap: 28px;
+}
+
+.interest-form label {
+  position: relative;
+  gap: 6px;
+  color: #141414;
+  font-size: 13px;
+}
+
+.interest-form input {
+  min-height: 60px;
+  border: 0;
+  border-radius: 24px;
+  padding: 12px 20px;
+  background: #e8e8e9;
+  font-size: 16px;
+}
+
+.interest-form input::placeholder,
+.checkout-customer input::placeholder {
+  color: #a8a8ad;
+}
+
+.interest-form .button {
+  justify-self: center;
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+.booking-selection {
+  width: min(100% - 40px, 1080px);
+  min-height: calc(100vh - 167px);
+  margin: 0 auto;
+  padding: 50px 0 70px;
+}
+
+.booking-selection h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+}
+
+.booking-selection > p {
+  margin: 0 0 24px;
+}
+
+.booking-selection__form {
+  display: grid;
+  width: min(100%, 390px);
+  gap: 18px;
+}
+
+.booking-selection__form > label,
+.guest-count {
+  display: grid;
+  gap: 6px;
+}
+
+.booking-selection__form select,
+.guest-count select {
+  min-height: 38px;
+  border: 1px solid #c9cdd0;
+  border-radius: 4px;
+  padding: 6px 9px;
+  background: #fff;
+}
+
+.date-picker {
+  width: min(100%, 340px);
+  border: 1px solid #d5d5d5;
+  border-radius: 4px;
+  padding: 10px;
+  color: #141414;
+  background: #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 8%);
+}
+
+.date-picker__header,
+.date-picker__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.date-picker__header {
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.date-picker__header button,
+.date-picker__actions button {
+  border: 0;
+  padding: 3px 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.date-picker__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+  text-align: center;
+}
+
+.date-picker__weekday,
+.date-picker__grid button,
+.date-picker__empty {
+  display: grid;
+  min-width: 0;
+  height: 29px;
+  place-items: center;
+  font-size: 11px;
+}
+
+.date-picker__weekday {
+  font-weight: 600;
+}
+
+.date-picker__grid button {
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.date-picker__grid button:hover,
+.date-picker__grid button.is-selected {
+  color: #fff;
+  background: #1687bc;
+}
+
+.date-picker__time {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+  font-size: 11px;
+}
+
+.date-picker__time select,
+.date-picker__time span {
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  padding: 3px 5px;
+  background: #fff;
+  font-size: 11px;
+}
+
+.date-picker__actions {
+  margin-top: 7px;
+  border-top: 1px solid #eee;
+  padding-top: 6px;
+  color: #555;
+  font-size: 11px;
+}
+
+.sauna-page {
+  padding: 0 0 24px;
+}
+
+.sauna-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 0;
+}
+
+.sauna-option > div {
+  min-height: 160px;
+}
+
+.sauna-booking-panel {
+  min-height: 370px;
+  grid-template-columns: 1.05fr 0.78fr 1fr;
+  margin: 36px 0 50px;
+}
+
+.sauna-calendar {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 10px;
+  margin: 24px;
+  padding: 12px;
+}
+
+.sauna-calendar .date-picker {
+  width: 100%;
+  box-shadow: none;
+}
+
+.guest-count {
+  width: 100%;
+  grid-template-columns: 1fr 80px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.guest-count select {
+  min-height: 30px;
+}
+
+.sauna-calendar > .button,
+.booking-selection__form > .button {
+  min-height: 34px;
+  padding: 6px 12px;
+}
+
+.checkout-page {
+  width: 100%;
+  max-width: none;
+  padding: 40px max(calc((100% - 1230px) / 2), 6.5%) 0;
+}
+
+.checkout-page > h1 {
+  margin: 24px 0 54px;
+  text-align: left;
+  font-size: 30px;
+}
+
+.checkout-progress {
+  justify-content: space-between;
+  gap: 0;
+}
+
+.checkout-progress span {
+  z-index: 1;
+  width: 56px;
+  height: 56px;
+  font-size: 24px;
+}
+
+.checkout-progress i {
+  width: auto;
+  height: 4px;
+  flex: 1;
+  margin: 0 -2px;
+}
+
+.checkout-form {
+  display: block;
+}
+
+.checkout-top {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(300px, 1fr);
+  align-items: center;
+  gap: 10%;
+  min-height: 430px;
+  padding-bottom: 56px;
+}
+
+.checkout-summary {
+  min-height: 390px;
+  gap: 18px;
+  padding: 36px 54px;
+  background: #0b1f3b;
+}
+
+.checkout-summary h2,
+.checkout-summary > strong:last-child {
+  font-size: 24px;
+}
+
+.checkout-summary > strong:first-of-type {
+  font-size: 19px;
+}
+
+.checkout-summary span {
+  font-size: 15px;
+}
+
+.checkout-customer {
+  width: min(100%, 350px);
+  gap: 25px;
+}
+
+.checkout-customer label {
+  gap: 5px;
+  font-size: 11px;
+}
+
+.checkout-customer input {
+  min-height: 60px;
+  border: 0;
+  border-radius: 24px;
+  padding: 12px 20px;
+  background: #e8e8e9;
+}
+
+.button--plain {
+  width: fit-content;
+  min-height: 38px;
+  justify-self: center;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 4px 28px;
+  color: #141414;
+  background: #fff;
+  font-weight: 400;
+}
+
+.payment-section {
+  margin: 0 calc(-1 * max(calc((100vw - 1230px) / 2), 6.5%));
+  padding: 34px max(calc((100vw - 1230px) / 2), 6.5%) 45px;
+  background: #fafafa;
+}
+
+.payment-section h2 {
+  margin: 0 0 24px;
+  font-size: 28px;
+}
+
+.payment-methods {
+  display: flex;
+  border: 0;
+  padding: 0;
+}
+
+.payment-methods label {
+  min-height: 36px;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.payment-methods label.is-selected {
+  border-color: #777;
+  background: #eee;
+}
+
+.payment-methods input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.swish-wordmark {
+  color: #141414;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.card-details {
+  display: grid;
+  grid-template-columns: minmax(200px, 1.6fr) minmax(90px, 0.7fr) minmax(90px, 0.7fr);
+  gap: 18px 38px;
+  max-width: 1000px;
+  margin-top: 14px;
+}
+
+.card-details label {
+  display: grid;
+  gap: 8px;
+}
+
+.card-details input {
+  min-height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+.card-details__name {
+  grid-column: 1 / 3;
+}
+
+.checkout-pay {
+  display: flex;
+  min-width: 160px;
+  margin: 18px auto 28px;
+}
+
+.success-page {
+  min-height: calc(100vh - 131px);
+}
+
+.success-page h1,
+.success-page p {
+  font-size: 24px;
+}
+
+.success-page p {
+  font-size: 24px;
+}
+
+.site-footer {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+  padding: 30px max(5.5vw, 28px) 46px;
+}
+
+.site-footer > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-footer a,
+.site-footer span {
+  margin-top: 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.activity-copy .button {
+  margin: 8px 8px 0 0;
+  font-size: 20px;
+}
+
+.swish-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 0;
+  background: #fff;
+}
+
+.swish-app {
+  position: relative;
+  display: flex;
+  width: min(100%, 876px);
+  min-height: 680px;
+  flex-direction: column;
+  align-items: center;
+  padding: 62px 24px 44px;
+  background: #fff;
+}
+
+.swish-app h1 {
+  margin: 0 0 18px;
+  font-size: 30px;
+}
+
+.swish-settings {
+  position: absolute;
+  top: 48px;
+  right: 9.5%;
+  border: 0;
+  color: #0878bf;
+  background: transparent;
+  font-size: 25px;
+}
+
+.swish-app__logo {
+  width: 93px;
+  height: 93px;
+  object-fit: contain;
+  margin-bottom: 38px;
+}
+
+.swish-app__pay {
+  width: 220px;
+  min-height: 57px;
+  border-radius: 8px;
+  color: #fff;
+  background: #0878bf;
+  font-size: 20px;
+}
+
+.swish-app__quick-actions {
+  display: flex;
+  justify-content: center;
+  gap: 108px;
+  margin-top: 32px;
+  color: #8a8a91;
+  font-size: 20px;
+}
+
+.swish-app__quick-actions > div {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+}
+
+.swish-quick-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 50%;
+  color: #0878bf;
+  background: #e8e8e9;
+  font-size: 25px;
+}
+
+.swish-app__nav {
+  display: flex;
+  width: 300px;
+  justify-content: space-between;
+  margin-top: 80px;
+  color: #8a8a91;
+  font-size: 22px;
+}
+
+.swish-app__nav span {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+}
+
+.swish-app__nav small {
+  font-size: 14px;
+}
+
+.swish-app__nav span:first-child {
+  color: #141414;
+}
+
+.swish-app__links {
+  display: flex;
+  width: 250px;
+  justify-content: space-between;
+  margin-top: 36px;
+}
+
+.swish-app__links a {
+  border-bottom: 1px solid #8a8a91;
+  padding: 4px 10px;
+  color: #8a8a91;
+  text-decoration: none;
+}
+
+.swish-wordmark {
+  display: block;
+  width: 84px;
+  height: auto;
+  object-fit: contain;
+}
+
+.success-home {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 34px;
+  border-bottom: 1px solid #8a8a91;
+  padding-bottom: 6px;
+  color: #66666e;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.experience-decoration--steps,
+.experience-decoration--walk,
+.experience-decoration--pizza {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.experience-yoga-mark img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 700px) {
+  .page-arrows {
+    min-height: 32px;
+  }
+
+  .page-title {
+    min-height: 64px;
+    padding: 20px 24px 12px;
+  }
+
+  .page-title h1 {
+    font-size: 28px;
+  }
+
+  .activity-row,
+  .camping-page .activity-row,
+  .experience-page .activity-row,
+  .experience-page .activity-row--sand,
+  .experience-page .activity-row--pink {
+    display: flex;
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .activity-row--left .activity-copy,
+  .activity-row--right .activity-copy,
+  .camping-page .activity-row--left .activity-copy,
+  .camping-page .activity-row--right .activity-copy {
+    order: 1;
+    padding: 30px 24px;
+  }
+
+  .activity-row--left .activity-image,
+  .activity-row--right .activity-image,
+  .camping-page .activity-row--left .activity-image,
+  .camping-page .activity-row--right .activity-image {
+    order: 0;
+    height: min(72vw, 360px);
+    min-height: 0;
+  }
+
+  .activity-copy h2 {
+    font-size: 26px;
+  }
+
+  .activity-copy p {
+    font-size: 14px;
+  }
+
+  .camping-page .activity-row + .activity-row {
+    margin-top: 42px;
+  }
+
+  .experience-decoration--guideline,
+  .experience-decoration--steps,
+  .experience-decoration--walk,
+  .experience-decoration--pizza {
+    display: none;
+  }
+
+  .experience-yoga-mark {
+    display: none;
+  }
+
+  .venue-page {
+    padding: 0 12px 28px;
+  }
+
+  .venue-gallery {
+    height: auto;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 10px 0 22px;
+  }
+
+  .venue-gallery img {
+    height: 210px;
+  }
+
+  .venue-company {
+    padding: 0 12px 38px;
+  }
+
+  .venue-company h1 {
+    font-size: 28px;
+  }
+
+  .venue-details {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .venue-page > .feature-rows .activity-row,
+  .venue-page > .feature-rows .activity-row .activity-image {
+    min-height: 0;
+  }
+
+  .events-page {
+    min-height: 460px;
+    padding: 70px 28px;
+  }
+
+  .event-list p {
+    font-size: 26px;
+  }
+
+  .about-page {
+    min-height: auto;
+    padding: 30px 24px 44px;
+  }
+
+  .about-page > h1,
+  .about-page > h2 {
+    font-size: 28px;
+  }
+
+  .about-tabs {
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+
+  .about-details {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-page {
+    min-height: calc(100vh - 150px);
+    padding: 36px 20px 50px;
+  }
+
+  .interest-page > h1 {
+    margin-bottom: 28px;
+    font-size: 36px;
+  }
+
+  .interest-form {
+    gap: 20px;
+  }
+
+  .booking-selection {
+    width: calc(100% - 32px);
+    padding-top: 30px;
+  }
+
+  .sauna-options {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .sauna-option {
+    grid-template-columns: minmax(110px, 0.8fr) minmax(0, 1fr);
+  }
+
+  .sauna-option img {
+    height: 100%;
+    min-height: 170px;
+  }
+
+  .sauna-booking-panel {
+    grid-template-columns: 1fr;
+    margin: 24px 0;
+  }
+
+  .sauna-booking-panel > img {
+    height: min(70vw, 320px);
+    min-height: 0;
+  }
+
+  .sauna-calendar {
+    margin: 0 16px 18px;
+  }
+
+  .checkout-page {
+    padding: 28px 16px 0;
+  }
+
+  .checkout-progress span {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .checkout-page > h1 {
+    margin: 22px 0 30px;
+    font-size: 26px;
+  }
+
+  .checkout-top {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-bottom: 30px;
+  }
+
+  .checkout-summary {
+    min-height: 0;
+    padding: 26px;
+  }
+
+  .checkout-customer {
+    width: 100%;
+  }
+
+  .payment-section {
+    margin: 0 -16px;
+    padding: 28px 16px 32px;
+  }
+
+  .payment-section h2 {
+    font-size: 24px;
+  }
+
+  .card-details {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .card-details label:first-child,
+  .card-details__name {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    padding: 28px 24px 38px;
+  }
+
+  .site-footer a,
+  .site-footer span {
+    font-size: 14px;
+  }
+
+  .activity-copy .button {
+    font-size: 16px;
+  }
+
+  .swish-app {
+    min-height: 100vh;
+    justify-content: center;
+    padding: 56px 18px 34px;
+  }
+
+  .swish-app__quick-actions {
+    gap: 56px;
+  }
+
+  .swish-app__nav {
+    width: min(100%, 300px);
+    margin-top: 64px;
+  }
+
+  .success-home {
+    font-size: 16px;
   }
 }
