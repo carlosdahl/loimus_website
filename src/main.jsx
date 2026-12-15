@@ -425,6 +425,7 @@ const saunaOptions = [
     id: "gemensam",
     title: "Gemensam bastu",
     image: "/images/sauna-groups.png",
+    detailImage: "/images/sauna-groups-detail.png",
     duration: "2 timmar",
     details: "Bastu tillsammans med andra gäster.",
     price: "80 kr per person",
@@ -433,6 +434,7 @@ const saunaOptions = [
     id: "badtunna",
     title: "Badtunna",
     image: "/images/sauna-hot-tub.png",
+    detailImage: "/images/sauna-hot-tub-detail.png",
     duration: "2 timmar",
     details: "Njut av värmen med utsikt över vattnet.",
     price: "250 kr per person",
@@ -540,7 +542,7 @@ function SaunaCalendarPanel({ option }) {
 
   return (
     <section className="sauna-booking-panel" id={`booking-${option.id}`}>
-      <img src={option.image} alt="" loading="lazy" />
+      <img src={option.detailImage ?? option.image} alt="" loading="lazy" />
       <div className="sauna-booking-panel__details">
         <h2>{option.title}</h2>
         <p>{option.details}</p>
