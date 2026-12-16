@@ -17,7 +17,7 @@ const activities = [
   {
     id: "camping",
     title: "Friluft camping",
-    image: "/images/camping.png",
+    image: "/images/pizza.png",
     imageAlt: "Tält på en campingplats i skogen",
     copy: "Bo hos oss på ett sätt som passar just dig. Välj ett av våra campingområden. Oavsett om du vill ha naturkänsla eller lite mer komfort får du ett smidigt och familjevänligt boende med tillgång till restauranger och massor av aktiviteter direkt på området. Här bor du inte bara; du har upplevelser runt varje hörn.",
     action: "Skicka intresseanmälan",
@@ -61,7 +61,7 @@ const activities = [
   {
     id: "pizza",
     title: "Lär dig att göra din egen pizza",
-    image: "/images/pizza.png",
+    image: "/images/camping.png",
     imageAlt: "Pizza som gräddas i en vedeldad ugn",
     copy: "Lär dig göra din egen vedugnsbakad pizza, du får guidning i hur du får till den bästa värmen, bästa degen och godaste pizzan av Zanichellis pizza.",
     action: "Boka pizza",
