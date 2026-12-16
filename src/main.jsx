@@ -17,8 +17,8 @@ const activities = [
   {
     id: "camping",
     title: "Friluft camping",
-    image: "/images/camping.png",
-    imageAlt: "Tält på en campingplats i skogen",
+    image: "/images/pizza.png",
+    imageAlt: "Tält vid vattnet på en campingplats",
     copy: "Bo hos oss på ett sätt som passar just dig. Välj ett av våra campingområden. Oavsett om du vill ha naturkänsla eller lite mer komfort får du ett smidigt och familjevänligt boende med tillgång till restauranger och massor av aktiviteter direkt på området. Här bor du inte bara; du har upplevelser runt varje hörn.",
     action: "Skicka intresseanmälan",
     href: "/camping",
@@ -61,7 +61,7 @@ const activities = [
   {
     id: "pizza",
     title: "Lär dig att göra din egen pizza",
-    image: "/images/pizza.png",
+    image: "/images/camping.png",
     imageAlt: "Pizza som gräddas i en vedeldad ugn",
     copy: "Lär dig göra din egen vedugnsbakad pizza, du får guidning i hur du får till den bästa värmen, bästa degen och godaste pizzan av Zanichellis pizza.",
     action: "Boka pizza",
@@ -194,26 +194,36 @@ function PublicLayout({ children, showFooter = true }) {
   );
 }
 
+function PageTitle({ children }) {
+  return (
+    <div className="page-title">
+      <h1>{children}</h1>
+    </div>
+  );
+}
+
 function PageArrows() {
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
-  const arrows = {
-    "/boka-bastu": ["/", "/camping"],
-    "/bastu": ["/", "/camping"],
-    "/camping": ["/boka-bastu", "/upplevelser"],
-    "/upplevelser": ["/camping", "/boka-hela-loimus"],
-    "/upplevelse-paket": ["/camping", "/boka-hela-loimus"],
-    "/boka-hela-loimus": ["/upplevelser", "/eventkalender"],
-    "/eventkalender": ["/boka-hela-loimus", "/om-oss"],
-    "/om-oss": ["/eventkalender", "/utforska-garden"],
-    "/utforska-garden": ["/om-oss", "/"],
+  const previousPages = {
+    "/boka-bastu": { href: "/", title: "Startsidan" },
+    "/bastu": { href: "/", title: "Startsidan" },
+    "/camping": { href: "/boka-bastu", title: "Boka bastu" },
+    "/upplevelser": { href: "/camping", title: "Camping" },
+    "/upplevelse-paket": { href: "/camping", title: "Camping" },
+    "/boka-hela-loimus": { href: "/upplevelser", title: "Upplevelse paket" },
+    "/eventkalender": { href: "/boka-hela-loimus", title: "Boka hela Loimus" },
+    "/om-oss": { href: "/eventkalender", title: "Eventkalender" },
+    "/utforska-garden": { href: "/om-oss", title: "Om oss" },
   };
-  const destinations = arrows[path];
-  if (!destinations) return null;
+  const previousPage = previousPages[path];
+  if (!previousPage) return null;
 
   return (
     <nav className="page-arrows" aria-label="Sidnavigering">
-      <a href={destinations[0]} aria-label="Föregående sida">←</a>
-      <a href={destinations[1]} aria-label="Nästa sida">→</a>
+      <a className="page-back-link" href={previousPage.href}>
+        <span className="page-back-link__arrow" aria-hidden="true">←</span>
+        <span>Tillbaka till {previousPage.title}</span>
+      </a>
     </nav>
   );
 }
@@ -298,7 +308,7 @@ function CampingPage() {
   ];
   return (
     <PublicLayout>
-      <div className="page-title"><h1>Camping</h1></div>
+      <PageTitle>Camping</PageTitle>
       <div className="camping-page">
         <FeatureRows items={campingActivities} />
       </div>
@@ -315,6 +325,7 @@ function ExperiencesPage() {
   ];
   return (
     <PublicLayout>
+      <PageTitle>Upplevelse paket</PageTitle>
       <div className="experience-page">
         <img className="experience-decoration experience-decoration--guideline" src="/images/figma/experience-guideline.png" alt="" />
         <img className="experience-decoration experience-decoration--steps" src="/images/figma/experience-steps.svg" alt="" />
@@ -337,6 +348,7 @@ function VenuePage() {
   const weddingActivity = activities.find((activity) => activity.id === "brollop");
   return (
     <PublicLayout>
+      <PageTitle>Boka hela Loimus</PageTitle>
       <section className="venue-page">
         <div className="venue-gallery" aria-label="Bilder från företagsevent">
           <img src="/images/figma/venue-company-1.png" alt="Föreläsning för en grupp" />
@@ -344,7 +356,7 @@ function VenuePage() {
           <img src="/images/figma/venue-company-3.png" alt="Kollegor planerar tillsammans" />
         </div>
         <article className="venue-company">
-          <h1>För Företaget</h1>
+          <h2>För Företaget</h2>
           <p>Ta med ditt arbetslag på en härlig dag ut till Holmön, kombinera arbete med återhämtning &amp; gruppstärkande roliga aktiviteter. Vi skräddarsyr dagen efter era behov och önskemål. Se dom olika aktiviteterna och markera det som ni önskar så styr vi upp dagen åt er.</p>
           <div className="venue-details">
             <ul>
@@ -369,6 +381,7 @@ function EventsPage() {
   const events = ["Musik på sanden", "Pizza & bärs", "Skotervåffel café"];
   return (
     <PublicLayout>
+      <PageTitle>Eventkalender</PageTitle>
       <section className="events-page" aria-label="Kommande event">
         <div className="event-list">
           {events.map((event) => <p key={event}>{event}</p>)}
@@ -446,6 +459,7 @@ const saunaOptions = [
 function SaunaPage() {
   return (
     <PublicLayout>
+      <PageTitle>Boka bastu</PageTitle>
       <section className="sauna-page">
         <div className="sauna-options">
           {saunaOptions.map((option) => (
@@ -783,9 +797,8 @@ function AdminShell({
   children,
   active,
   onPrevious,
-  onNext,
+  onPreviousLabel,
   previousIcon = "/images/admin-arrow-left.svg",
-  nextIcon = "/images/admin-arrow-right.svg",
 }) {
   return (
     <div className="admin-shell">
@@ -811,19 +824,10 @@ function AdminShell({
                 className="admin-route-control admin-route-control--previous"
                 type="button"
                 onClick={onPrevious}
-                aria-label="Gå till föregående sida"
+                aria-label={`Tillbaka till ${onPreviousLabel}`}
               >
                 <img src={previousIcon} alt="" />
-              </button>
-            )}
-            {onNext && (
-              <button
-                className="admin-route-control admin-route-control--next"
-                type="button"
-                onClick={onNext}
-                aria-label="Gå till nästa sida"
-              >
-                <img src={nextIcon} alt="" />
+                <span>Tillbaka till {onPreviousLabel}</span>
               </button>
             )}
           </div>
@@ -861,11 +865,9 @@ function AdminDashboard() {
 function BookingsPage() {
   return (
     <AdminShell
+      onPreviousLabel="Översikt"
       onPrevious={() => {
         window.location.href = "/admin";
-      }}
-      onNext={() => {
-        window.location.href = "/admin/bookings/per-sjonberg";
       }}
     >
       <div className="bookings-table-wrap">
@@ -921,18 +923,12 @@ function BookingDetailPage({ booking, isWaitingList = false }) {
 
   return (
     <AdminShell
+      onPreviousLabel={isWaitingList ? "Bokning" : "Bokningar"}
       onPrevious={() => {
         window.location.href = isWaitingList
           ? `/admin/bookings/${bookings[0].id}`
           : "/admin/bookings";
       }}
-      onNext={
-        !isWaitingList
-          ? () => {
-              window.location.href = "/admin/bookings/waiting";
-            }
-          : undefined
-      }
     >
       <div className="booking-detail">
         <h1>Bokning</h1>
