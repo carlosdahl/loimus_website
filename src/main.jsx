@@ -17,7 +17,7 @@ const activities = [
   {
     id: "camping",
     title: "Friluft camping",
-    image: "/images/pizza.png",
+    image: "/images/camping.png",
     imageAlt: "Tält på en campingplats i skogen",
     copy: "Bo hos oss på ett sätt som passar just dig. Välj ett av våra campingområden. Oavsett om du vill ha naturkänsla eller lite mer komfort får du ett smidigt och familjevänligt boende med tillgång till restauranger och massor av aktiviteter direkt på området. Här bor du inte bara; du har upplevelser runt varje hörn.",
     action: "Skicka intresseanmälan",
@@ -61,7 +61,7 @@ const activities = [
   {
     id: "pizza",
     title: "Lär dig att göra din egen pizza",
-    image: "/images/camping.png",
+    image: "/images/pizza.png",
     imageAlt: "Pizza som gräddas i en vedeldad ugn",
     copy: "Lär dig göra din egen vedugnsbakad pizza, du får guidning i hur du får till den bästa värmen, bästa degen och godaste pizzan av Zanichellis pizza.",
     action: "Boka pizza",
@@ -228,14 +228,16 @@ function ActivitySection({ activity }) {
       <div className="activity-copy">
         <h2 id={`${activity.id}-title`}>{activity.title}</h2>
         <p>{activity.copy}</p>
-        {activity.showMore !== false && (
-          <a className="button button--outline" href={activity.href}>
-            Visa mer <span aria-hidden="true">↗</span>
+        <div className="activity-actions">
+          <a className="button button--orange" href={activity.actionHref}>
+            {activity.action}
           </a>
-        )}
-        <a className="button button--orange" href={activity.actionHref}>
-          {activity.action}
-        </a>
+          {activity.showMore !== false && (
+            <a className="button button--outline" href={activity.href}>
+              Läs mer <span aria-hidden="true">↗</span>
+            </a>
+          )}
+        </div>
       </div>
       <img className="activity-image" src={activity.image} alt={activity.imageAlt} loading="lazy" />
     </section>
@@ -249,14 +251,14 @@ function HomePage() {
         <img className="hero__image" src="/images/sauna-hero.png" alt="" />
         <PublicHeader hero />
         <div className="hero__content">
-          <h1 id="hero-title">Vedeldad bastu vid havet</h1>
-          <p>Avslappna dig från kyl väder och njuta av bastu ensam eller i gemensam sällskap.</p>
+          <h1 id="hero-title">Vedeldad bastu<br className="hero-desktop-break" /> vid havet</h1>
+          <p>Avsläppa dig från kyl väder och njuta av bastu<br className="hero-desktop-break" /> ensam eller i gemensam sällskap.</p>
           <a className="button button--orange" href="/boka-bastu">
             Boka Bastu
           </a>
         </div>
       </section>
-      <div className="activities">
+      <div className="activities home-activities">
         {activities.map((activity) => (
           <ActivitySection key={activity.id} activity={activity} />
         ))}
